@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796037169921,
+  "lastUpdate": 1796641517152,
   "repoUrl": "https://github.com/ClickHouse/ClickBOM",
   "entries": {
     "Benchmark": [
@@ -10416,6 +10416,54 @@ window.BENCHMARK_DATA = {
             "value": 7,
             "unit": "allocs/op",
             "extra": "138668 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1da0d91b0de68acd195d1ba2ddbab48590448ba3",
+          "message": "Bump alpine from 3.24 to 3.25\n\nBumps alpine from 3.24 to 3.25.\n\n---\nupdated-dependencies:\n- dependency-name: alpine\n  dependency-version: '3.25'\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-07T11:04:28Z",
+          "tree_id": "1db3a28b2f2291245b39d7208109285c102bcf26",
+          "url": "https://github.com/ClickHouse/ClickBOM/commit/1da0d91b0de68acd195d1ba2ddbab48590448ba3"
+        },
+        "date": 1796641516678,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkDetectSBOMFormat",
+            "value": 8787,
+            "unit": "ns/op\t     897 B/op\t       7 allocs/op",
+            "extra": "134551 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDetectSBOMFormat - ns/op",
+            "value": 8787,
+            "unit": "ns/op",
+            "extra": "134551 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDetectSBOMFormat - B/op",
+            "value": 897,
+            "unit": "B/op",
+            "extra": "134551 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDetectSBOMFormat - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "134551 times\n4 procs"
           }
         ]
       }

@@ -39,7 +39,7 @@ RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build \
 # The AWS CLI is intentionally NOT installed: every S3 call goes through the
 # AWS SDK, and the CLI's glibc build could not even execute on the previous
 # distroless/static runtime (no glibc) — it was ~200MB of dead weight.
-FROM alpine:3.24 AS tools
+FROM alpine:3.25 AS tools
 
 # Pinned so image builds are reproducible and do not depend on the
 # unauthenticated GitHub "latest release" API (rate-limited, and a failure

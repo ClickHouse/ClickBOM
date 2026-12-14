@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796641964546,
+  "lastUpdate": 1797246324075,
   "repoUrl": "https://github.com/ClickHouse/ClickBOM",
   "entries": {
     "Benchmark": [
@@ -10656,6 +10656,54 @@ window.BENCHMARK_DATA = {
             "value": 7,
             "unit": "allocs/op",
             "extra": "133934 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "960f41beebf80386eec80c504fbd831b768caa7d",
+          "message": "Bump golang from 1.27.3-alpine3.24 to 1.27.5-alpine3.24\n\nBumps golang from 1.27.3-alpine3.24 to 1.27.5-alpine3.24.\n\n---\nupdated-dependencies:\n- dependency-name: golang\n  dependency-version: 1.27.5-alpine3.24\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-14T11:04:18Z",
+          "tree_id": "cb386615d5335f4031f5de995010a61c00e80e8c",
+          "url": "https://github.com/ClickHouse/ClickBOM/commit/960f41beebf80386eec80c504fbd831b768caa7d"
+        },
+        "date": 1797246323420,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkDetectSBOMFormat",
+            "value": 8762,
+            "unit": "ns/op\t     896 B/op\t       7 allocs/op",
+            "extra": "135026 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDetectSBOMFormat - ns/op",
+            "value": 8762,
+            "unit": "ns/op",
+            "extra": "135026 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDetectSBOMFormat - B/op",
+            "value": 896,
+            "unit": "B/op",
+            "extra": "135026 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDetectSBOMFormat - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "135026 times\n4 procs"
           }
         ]
       }
